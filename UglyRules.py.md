@@ -1,4 +1,6 @@
-This script is meant to help identify rules that have common characteristics that may identify a rule that may not be optimized that the user can review.
+This script is meant to help identify rules that have common characteristics that may identify a rule that may not be optimized that the user can review. I categorize a rule as "Ugly" when it has attributes that are CPU/Memory intensive but I don't actually mean the rule is "bad" necessarily. I just want to bring the rule to the user attention if they are experiencing performance issues.
+
+This script is designed to be run on a NetWitness device targeting the Admin Server and running Python 2.7.
 
 ***
 
