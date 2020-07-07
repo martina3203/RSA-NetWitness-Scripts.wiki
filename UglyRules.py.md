@@ -1,4 +1,3 @@
-# Uglyrules.py
 This script is meant to help identify rules that have common characteristics that may identify  
 
 
